@@ -1,7 +1,7 @@
 // src/components/Header.jsx
 import React, { useState } from "react";
 import { Link } from "react-scroll";
-import "../styles/Components.css";
+import "../styles/components.css";
 import "../styles/Header.css";
 
 function Header({ toggleTheme }) {
