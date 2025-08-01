@@ -1,0 +1,102 @@
+/* Base Layout */
+.skills-section {
+  background-color: var(--bg);
+  color: var(--text);
+  padding: 4rem 2rem;
+  transition: background-color 0.3s ease;
+}
+
+/* Title */
+.section-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 3rem;
+  color: var(--accent);
+}
+
+/* Grid Wrapper */
+.grid-wrapper {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2.5rem;
+  padding: 0 1rem;
+}
+
+/* Category Card */
+.category-block {
+  background-color: var(--card-bg);
+  border-radius: 18px;
+  padding: 1.8rem;
+  box-shadow: var(--card-shadow);
+  transition: all 0.3s ease;
+  border: 1px solid var(--border-color);
+}
+.category-block:hover {
+  transform: translateY(-4px);
+}
+
+.category-block h3 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--accent);
+  margin-bottom: 1.2rem;
+  text-align: left;
+}
+
+/* Skills Container */
+.skill-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+/* Skill Card */
+.skill-card {
+  flex: 1 1 90px;
+  min-width: 90px;
+  background-color: var(--badge-bg);
+  color: var(--badge-text);
+  padding: 0.7rem 0.9rem;
+  text-align: center;
+  border-radius: 10px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  box-shadow: var(--badge-shadow);
+  transition: all 0.25s ease;
+}
+.skill-card:hover {
+  transform: scale(1.05);
+  background-color: var(--badge-hover);
+  cursor: default;
+}
+
+/* Light Theme */
+:root {
+  --bg: #f4f6f8;
+  --text: #1e293b;
+  --accent: #2563eb;
+  --card-bg: #ffffff;
+  --card-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+  --badge-bg: #f1f5f9;
+  --badge-hover: #e2e8f0;
+  --badge-text: #0f172a;
+  --badge-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  --border-color: #e2e8f0;
+}
+
+/* Dark Theme */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0f172a;
+    --text: #f8fafc;
+    --accent: #60a5fa;
+    --card-bg: #1e293b;
+    --card-shadow: 0 8px 24px rgba(255, 255, 255, 0.05);
+    --badge-bg: #334155;
+    --badge-hover: #475569;
+    --badge-text: #f1f5f9;
+    --badge-shadow: 0 2px 8px rgba(255, 255, 255, 0.03);
+    --border-color: #334155;
+  }
+}

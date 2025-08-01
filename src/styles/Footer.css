@@ -1,0 +1,22 @@
+.custom-footer {
+  padding: 0.5rem;
+  text-align: center;
+  background-color: white;   /* light mode background */
+  color: black;              /* light mode text */
+}
+
+/* Optional: If you want exact previous light mode */
+@media (prefers-color-scheme: light) {
+  .custom-footer {
+    background-color: #f3f4f6;
+    color: #1f2937;
+  }
+}
+
+/* Dark mode override */
+@media (prefers-color-scheme: dark) {
+  .custom-footer {
+    background-color: #111827;
+    color: #e5e7eb;
+  }
+}

@@ -1,0 +1,133 @@
+/* -------- Light/Ddefault mode styles -------- */
+.journey-section {
+  background-color: #f9f9f9;
+  color: #333;
+  padding: 4rem 2rem;
+  min-height: 100vh;
+}
+
+.journey-wrapper {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.journey-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.journey-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #007bff;
+}
+
+.journey-subtitle {
+  font-size: 1.1rem;
+  color: #666;
+  margin-top: 0.5rem;
+}
+
+.journey-timeline {
+  position: relative;
+  padding-left: 20px;
+  border-left: 4px solid #007bff;
+}
+
+.journey-item {
+  margin-bottom: 2rem;
+  position: relative;
+}
+
+.journey-dot {
+  position: absolute;
+  left: -12px;
+  top: 6px;
+  width: 12px;
+  height: 12px;
+  background-color: #007bff;
+  border-radius: 40%;
+  border: 2px solid white;
+}
+
+.journey-content {
+  margin-left: 20px;
+  padding: 0.5rem 1rem;
+  background-color: #fff;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+}
+
+.journey-content h3 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  color: #222;
+}
+
+.journey-content p {
+  font-size: 1rem;
+  color: #555;
+}
+
+.back-home-container {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 3rem;
+}
+
+.back-home-btn {
+  background-color: #007bff;
+  color: white;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.back-home-btn:hover {
+  background-color: #0056b3;
+}
+
+/* -------- Dark mode styles (only when parent has `.dark` class) -------- */
+.dark .journey-section {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+.dark .journey-title {
+  color: #66b2ff;
+}
+
+.dark .journey-subtitle {
+  color: #aaa;
+}
+
+.dark .journey-timeline {
+  border-left: 4px solid #66b2ff;
+}
+
+.dark .journey-dot {
+  background-color: #66b2ff;
+}
+
+.dark .journey-content {
+  background-color: #1e1e1e;
+  box-shadow: 0 2px 6px rgba(255, 255, 255, 0.05);
+}
+
+.dark .journey-content h3 {
+  color: #f0f0f0;
+}
+
+.dark .journey-content p {
+  color: #ccc;
+}
+
+.dark .back-home-btn {
+  background-color: #66b2ff;
+}
+
+.dark .back-home-btn:hover {
+  background-color: #559de6;
+}

@@ -1,0 +1,24 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  transition: all 0.3s ease-in-out;
+}
+
+:root {
+  --bg: #ffffff;
+  --text: #111;
+  --primary: #007acc;
+}
+
+.dark {
+  --bg: #1e1e1e;
+  --text: #ffffff;
+  --primary: #00b7ff;
+}
+
+a {
+  text-decoration: none;
+  color: var(--primary);
+}
